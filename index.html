@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header>
+      <div class="logo">Dev<span>.Portfolio</span></div>
+      <!-- Wrapper added to align navigation elements to the right -->
+      <div class="header-right">
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="theme-toggle">
+          <i class="fas fa-sun" id="theme-icon"></i>
+        </div>
+        <div class="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h3>Hello, I'm</h3>
+        <h1>Angelito De Sagun</h1>
+        <h2>Software Developer</h2>
+        <p>
+          I build clean, scalable backend architectures and couple them with
+          intuitive, responsive user interfaces.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary-btn">View My Work</a>
+          <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-container">
+        <div class="about-text">
+          <p>
+            I am a passionate software developer dedicated to solving complex
+            problems and engineering robust digital solutions. With a deep
+            appreciation for clean code and architectural design patterns, I
+            thrive on turning ideas into reality.
+          </p>
+
+          <h3>Core Stack</h3>
+          <div class="skills-grid">
+            <div class="skill-tag"><i class="fas fa-code"></i> C#</div>
+            <div class="skill-tag">
+              <i class="fas fa-server"></i> ASP.NET MVC / Web API
+            </div>
+            <div class="skill-tag"><i class="fas fa-cloud"></i> REST API</div>
+            <div class="skill-tag"><i class="fab fa-html5"></i> HTML/CSS</div>
+            <div class="skill-tag">
+              <i class="fab fa-js"></i> JavaScript / JQuery
+            </div>
+            <div class="skill-tag"><i class="fab fa-react"></i> React</div>
+            <div class="skill-tag"><i class="fas fa-database"></i> SQL</div>
+            <div class="skill-tag"><i class="fas fa-database"></i> MySQL</div>
+            <div class="skill-tag">
+              <i class="fab fa-microsoft"></i> Azure DevOps
+            </div>
+            <div class="skill-tag">
+              <i class="fas fa-cloud-upload-alt"></i> Azure App Service
+            </div>
+            <div class="skill-tag"><i class="fab fa-github"></i> GitHub</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">
+          Backend / Full-Stack
+        </button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card" data-category="backend">
+          <div class="project-info">
+            <span class="project-category">Full-Stack</span>
+            <h3>Inventory Management System</h3>
+            <p>
+              A secure inventory web app featuring robust CRUD operations,
+              role-based access control for admins, and real-time stock level
+              monitoring dashboards.
+            </p>
+            <div class="project-tech">
+              <span>.NET Core</span><span>React</span><span>SQL Server</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="frontend">
+          <div class="project-info">
+            <span class="project-category">Frontend</span>
+            <h3>Student Attendance Dashboard</h3>
+            <p>
+              An interactive, highly visual dashboard tracking daily metrics.
+              Features modular navigation layouts and demographic breakdown
+              modals.
+            </p>
+            <div class="project-tech">
+              <span>React</span><span>Tailwind CSS</span
+              ><span>Context API</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-info">
+            <span class="project-category">Architecture</span>
+            <h3>Clean Architecture Web API</h3>
+            <p>
+              A production-ready backend template implementing CQRS with
+              MediatR, asynchronous event handling, and a soft-delete mechanism
+              for hierarchical data.
+            </p>
+            <div class="project-tech">
+              <span>C#</span><span>MediatR</span><span>EF Core</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-container">
+        <p>
+          I'm always open to discussing new projects, design systems, or
+          mentorship opportunities. Drop a line!
+        </p>
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn primary-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Alex Mercer. Built with HTML, CSS, and JS.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
